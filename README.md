@@ -10,3 +10,5 @@ SQL analysis on an order-to-cash dataset: customers, invoices, payments, deducti
 ## Week 2 - Grouping and summaries
 
 - week02.sql - deduction counts and totals by reason code and by customer, customers with 12 or more deductions (HAVING), and NULL reason codes labelled as (blank) using CASE
+
+week02_case_practice.sql - CASE practice: amount bands, invoice size bands, status labels, and a reconciliation check
