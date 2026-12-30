@@ -27,7 +27,7 @@ LEFT JOIN customers
 ON deductions.customer_id = customers.customer_id
 LEFT JOIN invoices
 ON deductions.invoice_id = invoices.invoice_id;
--- joines 3 tables using LEFT joun and show atleast one column from Each
+-- join 3 tables using LEFT join and show at least one column from Each, deductions with customer name and original invoice amount
 
 
 SELECT customers.region, SUM(invoices.amount_inr) AS open_invoice_value, COUNT(*) AS total_invoices
@@ -38,4 +38,4 @@ LEFT JOIN customers
 ON invoices.customer_id = customers.customer_id
 WHERE payment_id IS NULL
 GROUP BY customers.region;
--- shows total and count of open invoices with no matching payments
+-- shows total and count of open invoices with no matching payments, categorized by region
