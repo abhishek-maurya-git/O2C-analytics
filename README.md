@@ -18,3 +18,5 @@ SQL analysis on an order-to-cash dataset: customers, invoices, payments, deducti
 ## Week 3 - JOINs
 
 - week03.sql - open invoices (no payment) using LEFT JOIN and IS NULL, open count and value, deductions with customer names and original invoice amounts (3-table JOIN), and open invoice value by region
+
+- week03_awkward_cases.sql - JOIN checks: duplicate payments, row counts after a join, partly paid invoices with remaining balance (ties out to total deductions), and orphan payments
